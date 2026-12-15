@@ -3,7 +3,6 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C)
-![License](https://img.shields.io/badge/license-unspecified-lightgrey)
 
 A data analytics and business intelligence project exploring Pakistan's largest e-commerce dataset. The analysis turns raw transaction records into insights about revenue performance, customer behavior, payment preferences, seasonal trends, and operational opportunities.
 
@@ -31,8 +30,9 @@ A data analytics and business intelligence project exploring Pakistan's largest 
 ## Installation
 
 ```bash
-git clone https://github.com/johnnnys3/Ecommerce-analysis.git
-cd Ecommerce-analysis
+git clone https://github.com/johnnnys3/pakistan-ecommerce-analytics.git
+cd pakistan-ecommerce-analytics
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
@@ -42,21 +42,27 @@ pip install -r requirements.txt
 jupyter notebook Ecommerce_analysis.ipynb
 ```
 
-Dataset: Pakistan Largest E-Commerce Dataset, July 2016 – August 2018, covering order details, product categories, payment methods, customer information, dates, and prices.
+## Data
+
+The notebook analyses the *Pakistan Largest E-Commerce Dataset* (July 2016 - August 2018: order details, product categories, payment methods, customer information, dates and prices). The raw file is not stored in this repository.
+
+1. Download the dataset (search for the dataset name on Kaggle).
+2. Create a `data/` folder in the project root and put the CSV in it.
+3. If your file name differs, update `DATA_PATH` in the first code cell of the notebook.
+
+`data/` is listed in `.gitignore`, so the dataset is never committed.
 
 ## Project Structure
 
 ```text
-Ecommerce-analysis/
-├── Ecommerce_analysis.ipynb   # Cleaning, EDA, statistics, forecasting
+pakistan-ecommerce-analytics/
+├── Ecommerce_analysis.ipynb   # Setup, cleaning, EDA, statistics, forecasting
 ├── requirements.txt
+├── .gitignore
+├── data/                      # (not committed) place the downloaded CSV here
 └── README.md
 ```
 
 ## Contributing
 
-Contributions are welcome. Fork the repository, create a feature branch, and open a pull request describing your changes.
-
-## License
-
-No license specified.
+Create a feature branch and open a pull request describing your changes. Keep notebook outputs and the README in sync with any analysis change.
